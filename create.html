@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <!-- شعار النادي -->
+    <a class="navbar-brand" href="#">نادي العمالقة للصحة والتربية البدنية</a>
+
+    <!-- زر لاختيار الجدول -->
+    <button class="btn btn-outline-info me-2">انقر لتحديد الجنس</button>
+
+    <!-- مكان الراديو -->
+    
+
+    <!-- روابط الصفحة -->
+    <div class="ms-auto">
+      <a class="navbar-brand" href="index.html">الصفحة الرئاسية</a>
+      <a class="navbar-brand" href="create.html">حساب السعرات الحرارية</a>
+    </div>
+  </div>
+</nav>
+<div id="radio-container" ></div>
+
+<img src="img/bab.jpg" alt="Gym" class="img-fluid w-100" style="height: 70vh;">
+
+
+
+<section>
+      <div class="container py-4">
+    <div class="card shadow-sm">
+      <div class="card-body">
+        <h1 class="text-center mb-4">الطريقة الصحيحة لحساب السعرات الحرارية</h1>
+
+        <p class="highlight">
+          تختلف كمية السعرات الحرارية التي يحتاجها الجسم من 
+          <strong>شخصٍ إلى آخر</strong> باختلاف عدة عوامل مثل 
+          <strong>الوزن</strong>، <strong>الطول</strong>، <strong>العمر</strong>، 
+          <strong>الجنس</strong>، ومستوى <strong>النشاط البدني</strong>.
+          كما تختلف أيضًا بين <strong>الذكور والإناث</strong> بسبب اختلاف الكتلة العضلية 
+          ومعدل الأيض الأساسي (<abbr title="Basal Metabolic Rate">BMR</abbr>).
+        </p>
+
+        <p>
+          يوجد العديد من المواقع والتطبيقات التي تقدّر السعرات الحرارية، ولكن أغلبها 
+          قد تكون <strong>غير دقيقة</strong> لأنها تعتمد على تقديرات عامة. لذلك من المهم 
+          استخدام المعادلات العلمية المعتمدة مثل معادلة 
+          <strong>Mifflin–St Jeor</strong>، وهي الأدق وفق الدراسات الحديثة.
+        </p>
+
+        <div class="note">
+          <strong>ملاحظة:</strong> بعد حساب <code>BMR</code> باستخدام المعادلة المناسبة 
+          (للذكر أو للأنثى)، تُضرب القيمة في معامل النشاط للحصول على إجمالي السعرات اليومية 
+          (<code>TDEE</code>).
+        </div>
+      </div>
+    </div>
+</section>
+     
+    <script src="create.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
